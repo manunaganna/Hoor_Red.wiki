@@ -1,4 +1,4 @@
-In order to judge the success of a well-designed system, we determine whether the design of the system meets the requirements based on the following 6 KPIs
+In order to judge the success of a well-designed system, we determine whether the design of the system meets the requirements based on the following movement characteristics: 
 
 **Running Motion Recognition:**
 
@@ -18,11 +18,18 @@ Lying can be seen as a static motion. In this motion, its horizontal acceleratio
 
 **Standing Motion Recognition:**
 
-Standing is also a static motion. In this motion, the acceleration and angular velocity are also minimal. However, the distance measured by Ultrasonic Ranger is obviously different from that of Lying. Therefore, based on these three characteristics, it should be possible to identify the activity of Standing
+Standing is also a static motion. In this motion, the acceleration and angular velocity are also minimal. However, the distance measured by Ultrasonic Ranger is obviously different from that of Lying. Therefore, based on these three characteristics, it should be possible to identify the activity of Standing.
 
-**Web Dashboard:**
 
-The web dashboard can successfully display the training data and real-time activity sensor data.
+
+Further the KPIs have been extended to measure the success of the project:
+* Robust Model trained on sufficiently large dataset (i.e. 17,000 datapoints per motion).
+* Minimum of 85% accuracy acquired in detecting the motions described above.
+* Variability of user does not effect the performance of the model.
+* Robust overall system that does not break under user stress (i.e. Re-connectivity, buffered sampling rate)
+* The web dashboard can successfully display the training data and ~2s real-time activity sensor data.
+
+
 
 
 
