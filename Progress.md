@@ -12,7 +12,7 @@ Gyroscope: https://thingspeak.com/channels/2143469/private_show
 
 Barometer and Ultrasonic Ranger: https://thingspeak.com/channels/2143471/private_show
 
-**nRF52840**
+
 Mobile Node:
 Successfully executes BLE advertising such that it re-advertises when node disconnects to base.
 
