@@ -5,6 +5,7 @@ This project aims to develop a physical activity detection and classification sy
 The hardware used in this project is based on the B-L475E-IOT Platform. The platform contains a 3-axis accelerometer, a 3-axis gyroscope, a barometer, and an external ultrasonic ranger.
 
 **System Overview Block Diagram**
+
 <img width="452" alt="image" src="https://github.com/manunaganna/Hoor_Red/assets/110876587/da7c8c9e-98d0-4be1-8f16-dc8befcd0932">
 
 
